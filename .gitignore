@@ -1,0 +1,33 @@
+# 构建输出
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+
+# 编译产物
+*.exe
+*.exe.config
+*.pdb
+*.dll
+*.cache
+*.ilk
+
+# NuGet
+*.nupkg
+packages/
+
+# 系统文件
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
